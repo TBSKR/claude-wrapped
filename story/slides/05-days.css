@@ -1,0 +1,15 @@
+/* 5 days: twelve rows of days; the run glows */
+.slide-days .big { margin-top: calc(var(--u) * 6); color: #effff6; font-size: calc(var(--u) * 150); }
+.slide-days .lbl { margin-top: calc(var(--u) * 4); }
+.slide-days .grid { margin-top: calc(var(--u) * 30); display: grid; gap: calc(var(--u) * 3.6); }
+.slide-days .row { display: grid; grid-template-columns: calc(var(--u) * 14) repeat(31, calc(var(--u) * 7.2)); column-gap: calc(var(--u) * 2.9); align-items: center; }
+.slide-days .ml { font-size: calc(var(--u) * 8.5); font-weight: 700; color: var(--acc-soft); text-align: left; line-height: 1; }
+.slide-days .c { display: block; height: calc(var(--u) * 7.2); border-radius: calc(var(--u) * 2); }
+.slide-days .c.none { visibility: hidden; }
+.slide-days .c.fut { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--acc) 22%, transparent); }
+.slide-days .c.day { background: color-mix(in srgb, var(--acc) 10%, transparent); transition: background .25s ease, box-shadow .25s ease; }
+.slide-days .c.day[data-s="1"] { background: color-mix(in srgb, var(--acc) 32%, transparent); }
+.slide-days .c.day[data-s="2"] { background: #f2fff8; box-shadow: 0 0 calc(var(--u) * 6) color-mix(in srgb, var(--acc) 80%, transparent); transition: none; }
+.slide-days .c.day[data-s="3"] { background: #f6c453; box-shadow: 0 0 calc(var(--u) * 7) rgba(246, 196, 83, .75); }
+.slide-days .meaning { max-width: calc(var(--u) * 320); margin-top: calc(var(--u) * 30); }
+.slide-days .meaning .n { color: #f6c453; font-weight: 900; }

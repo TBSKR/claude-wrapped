@@ -1,0 +1,11 @@
+/* Cards (options/05-cards): Mona Sans wide black, one accent per story (mint, gold, pink), Martian Mono on the typed text */
+html[data-look="cards"] { --mono: 'Martian Mono'; --pen: #ff3f8e; --fg: #f6f6fa; --hi: #ffffff; --hot: #ffd68a; --on-hot: #1a1206; --alt: #9ff0e4; --ground: #050508; --surround: #040406; }
+html[data-look="cards"][data-theme] { --acc: #d9ccff; --acc-soft: #a49ac4; }
+html[data-look="cards"][data-theme="night"], html[data-look="cards"][data-theme="mint"], html[data-look="cards"][data-theme="pool"], html[data-look="cards"][data-theme="fleet"] { --acc: #9ff0e4; --acc-soft: #86b8b0; }
+html[data-look="cards"][data-theme="growth"], html[data-look="cards"][data-theme="listen"], html[data-look="cards"][data-theme="citrus"] { --acc: #ffd68a; --acc-soft: #c7ab7c; }
+html[data-look="cards"][data-theme="coral"], html[data-look="cards"][data-theme="ember"], html[data-look="cards"][data-theme="berry"] { --acc: #ffb0d4; --acc-soft: #c896ad; }
+html[data-look="cards"] :is(.slide-dayone .typedbox, .slide-ending .typedbox) { font-size: calc(var(--u) * 14.5); font-weight: 500; font-stretch: 87.5%; line-height: 1.4; }
+html[data-look="cards"] .slide-goal .cmd { font-size: calc(var(--u) * 34); font-weight: 600; }
+html[data-look="cards"] .slide-words .rr { font-size: calc(var(--u) * 16); font-weight: 600; }
+/* the big numbers in holo foil, like the number on a collectible card */
+html[data-look="cards"] .slide:not(.slide-goal) .t-num:not(.qmark) { background: linear-gradient(104deg, #9ff0e4 8%, #d9c4ff 38%, #ffe3a6 64%, #ffb0d4 92%); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; }

@@ -1,0 +1,12 @@
+/* 2 day one */
+.slide-dayone .day { font-size: calc(var(--u) * 38); margin-top: calc(var(--u) * 12); }
+.slide-dayone .time { margin-top: calc(var(--u) * 2); color: #eef1ff; }
+.slide-dayone .typedbox { position: relative; width: calc(var(--u) * 318); margin-top: calc(var(--u) * 26); padding: calc(var(--u) * 13) calc(var(--u) * 16) calc(var(--u) * 15) calc(var(--u) * 36); text-align: left; font-size: calc(var(--u) * 17.5); font-weight: 600; font-stretch: 90%; line-height: 1.28; color: #e3e8ff; background: rgba(8, 9, 26, .66); border-radius: calc(var(--u) * 16); box-shadow: inset 0 0 0 1px rgba(205, 214, 255, .16); }
+.slide-dayone .typedbox .chev { position: absolute; left: calc(var(--u) * 16); top: calc(var(--u) * 13); color: var(--acc-soft); font-weight: 800; }
+.slide-dayone .setup { max-width: calc(var(--u) * 300); }
+.slide-dayone .big { display: block; margin-top: calc(var(--u) * 24); margin-bottom: calc(var(--u) * 30); color: #eef1ff; }
+.slide-dayone .big .ln { display: block; white-space: nowrap; }
+.slide-dayone .big .ln-0, .slide-dayone .big .ln-1 { color: var(--acc); }
+/* the lines around the claim word open up, so the loop around it runs in clear space */
+.slide-dayone .big .ln-2 { margin-top: .2em; }
+.slide-dayone .big .ln-3 { margin-top: .28em; }

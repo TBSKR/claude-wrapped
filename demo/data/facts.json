@@ -1,0 +1,891 @@
+[
+ {
+  "id": "month.2026-01",
+  "value": 3904,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01",
+  "how": "prompts in the month"
+ },
+ {
+  "id": "month.2026-02",
+  "value": 4620,
+  "source": "sample data, made up for the demo",
+  "period": "2026-02",
+  "how": "prompts in the month"
+ },
+ {
+  "id": "month.2026-03",
+  "value": 6118,
+  "source": "sample data, made up for the demo",
+  "period": "2026-03",
+  "how": "prompts in the month"
+ },
+ {
+  "id": "month.2026-04",
+  "value": 7033,
+  "source": "sample data, made up for the demo",
+  "period": "2026-04",
+  "how": "prompts in the month"
+ },
+ {
+  "id": "month.2026-05",
+  "value": 7860,
+  "source": "sample data, made up for the demo",
+  "period": "2026-05",
+  "how": "prompts in the month"
+ },
+ {
+  "id": "month.2026-06",
+  "value": 8412,
+  "source": "sample data, made up for the demo",
+  "period": "2026-06",
+  "how": "prompts in the month"
+ },
+ {
+  "id": "month.2026-07",
+  "value": 9377,
+  "source": "sample data, made up for the demo",
+  "period": "2026-07",
+  "how": "prompts in the month"
+ },
+ {
+  "id": "month.2026-08",
+  "value": 9105,
+  "source": "sample data, made up for the demo",
+  "period": "2026-08",
+  "how": "prompts in the month"
+ },
+ {
+  "id": "month.2026-09",
+  "value": 10288,
+  "source": "sample data, made up for the demo",
+  "period": "2026-09",
+  "how": "prompts in the month"
+ },
+ {
+  "id": "month.2026-10",
+  "value": 11940,
+  "source": "sample data, made up for the demo",
+  "period": "2026-10",
+  "how": "prompts in the month"
+ },
+ {
+  "id": "month.2026-11",
+  "value": 13566,
+  "source": "sample data, made up for the demo",
+  "period": "2026-11",
+  "how": "prompts in the month"
+ },
+ {
+  "id": "month.2026-12",
+  "value": 4189,
+  "source": "sample data, made up for the demo",
+  "period": "2026-12",
+  "how": "prompts in the month"
+ },
+ {
+  "id": "month.partial",
+  "value": "2026-12",
+  "source": "sample data, made up for the demo",
+  "period": "2026-12",
+  "how": "the month of the last collect run"
+ },
+ {
+  "id": "month.peak",
+  "value": "2026-11",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "month with most prompts"
+ },
+ {
+  "id": "month.peak.count",
+  "value": 13566,
+  "source": "sample data, made up for the demo",
+  "period": "2026-11",
+  "how": "prompts in that month"
+ },
+ {
+  "id": "prompts.total",
+  "value": 96412,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "typed prompts in 2026"
+ },
+ {
+  "id": "hour.00",
+  "value": 8147,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 00:00-00:59, all days"
+ },
+ {
+  "id": "hour.01",
+  "value": 8828,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 01:00-01:59, all days"
+ },
+ {
+  "id": "hour.02",
+  "value": 7808,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 02:00-02:59, all days"
+ },
+ {
+  "id": "hour.03",
+  "value": 5941,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 03:00-03:59, all days"
+ },
+ {
+  "id": "hour.04",
+  "value": 2886,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 04:00-04:59, all days"
+ },
+ {
+  "id": "hour.05",
+  "value": 764,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 05:00-05:59, all days"
+ },
+ {
+  "id": "hour.06",
+  "value": 509,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 06:00-06:59, all days"
+ },
+ {
+  "id": "hour.07",
+  "value": 679,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 07:00-07:59, all days"
+ },
+ {
+  "id": "hour.08",
+  "value": 1188,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 08:00-08:59, all days"
+ },
+ {
+  "id": "hour.09",
+  "value": 1867,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 09:00-09:59, all days"
+ },
+ {
+  "id": "hour.10",
+  "value": 2631,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 10:00-10:59, all days"
+ },
+ {
+  "id": "hour.11",
+  "value": 3225,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 11:00-11:59, all days"
+ },
+ {
+  "id": "hour.12",
+  "value": 3480,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 12:00-12:59, all days"
+ },
+ {
+  "id": "hour.13",
+  "value": 3649,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 13:00-13:59, all days"
+ },
+ {
+  "id": "hour.14",
+  "value": 3819,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 14:00-14:59, all days"
+ },
+ {
+  "id": "hour.15",
+  "value": 3989,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 15:00-15:59, all days"
+ },
+ {
+  "id": "hour.16",
+  "value": 3904,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 16:00-16:59, all days"
+ },
+ {
+  "id": "hour.17",
+  "value": 3734,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 17:00-17:59, all days"
+ },
+ {
+  "id": "hour.18",
+  "value": 3734,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 18:00-18:59, all days"
+ },
+ {
+  "id": "hour.19",
+  "value": 4074,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 19:00-19:59, all days"
+ },
+ {
+  "id": "hour.20",
+  "value": 4583,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 20:00-20:59, all days"
+ },
+ {
+  "id": "hour.21",
+  "value": 5092,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 21:00-21:59, all days"
+ },
+ {
+  "id": "hour.22",
+  "value": 5601,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 22:00-22:59, all days"
+ },
+ {
+  "id": "hour.23",
+  "value": 6280,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 23:00-23:59, all days"
+ },
+ {
+  "id": "hour.block.night",
+  "value": 33610,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 00:00-04:59, all days"
+ },
+ {
+  "id": "hour.block.morning",
+  "value": 10863,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts with a local time in 05:00-11:59, all days"
+ },
+ {
+  "id": "hour.block.top",
+  "value": "night",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "the block of the day with most prompts"
+ },
+ {
+  "id": "hour.block.top.pct",
+  "value": 35,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "percent of all prompts in that block, rounded"
+ },
+ {
+  "id": "hour.peak",
+  "value": 1,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "local hour of day with most prompts"
+ },
+ {
+  "id": "history.firstDay",
+  "value": "2026-01-01",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "first local day with a prompt in 2026"
+ },
+ {
+  "id": "history.lastDay",
+  "value": "2026-12-06",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "last local day with a prompt in the data"
+ },
+ {
+  "id": "days.active",
+  "value": 340,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "local calendar days with at least one prompt"
+ },
+ {
+  "id": "days.streak",
+  "value": 340,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "longest run of consecutive active days"
+ },
+ {
+  "id": "prompt.first.local",
+  "value": "2026-01-01 00:02",
+  "source": "sample data, made up for the demo",
+  "period": "2026",
+  "how": "local time of the first typed prompt of 2026"
+ },
+ {
+  "id": "day1.gapMinutes",
+  "value": 3,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01",
+  "how": "minutes between the prompt of q.first and the prompt of q.dayone"
+ },
+ {
+  "id": "q.first",
+  "value": "happy new year claude. now rewrite the whole backend in rust",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01 00:02",
+  "how": "a made-up prompt for the demo"
+ },
+ {
+  "id": "q.dayone2",
+  "value": "wait it actually compiles?? keep going",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01 00:05",
+  "how": "a made-up prompt for the demo"
+ },
+ {
+  "id": "q.dayone2.word",
+  "value": "compiles",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01 00:05",
+  "how": "the word that the pen marks; a part of the quote"
+ },
+ {
+  "id": "q.title",
+  "value": "ship it before anyone wakes up",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01 00:05",
+  "how": "a made-up prompt for the demo"
+ },
+ {
+  "id": "q.chapter.1",
+  "value": "make it feel like a real product, not a demo",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-19 01:12",
+  "how": "a made-up prompt for the demo"
+ },
+ {
+  "id": "q.chapter.1.word",
+  "value": "real",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-19 01:12",
+  "how": "the word that the pen marks; a part of the quote"
+ },
+ {
+  "id": "q.chapter.2",
+  "value": "read the whole repo before you touch anything",
+  "source": "sample data, made up for the demo",
+  "period": "2026-03-08 03:40",
+  "how": "a made-up prompt for the demo"
+ },
+ {
+  "id": "q.chapter.2.word",
+  "value": "whole",
+  "source": "sample data, made up for the demo",
+  "period": "2026-03-08 03:40",
+  "how": "the word that the pen marks; a part of the quote"
+ },
+ {
+  "id": "q.chapter.3",
+  "value": "it worked yesterday. what did you change",
+  "source": "sample data, made up for the demo",
+  "period": "2026-05-22 23:55",
+  "how": "a made-up prompt for the demo"
+ },
+ {
+  "id": "q.chapter.3.word",
+  "value": "yesterday",
+  "source": "sample data, made up for the demo",
+  "period": "2026-05-22 23:55",
+  "how": "the word that the pen marks; a part of the quote"
+ },
+ {
+  "id": "q.chapter.4",
+  "value": "spin up twenty agents and keep the best one",
+  "source": "sample data, made up for the demo",
+  "period": "2026-07-30 02:18",
+  "how": "a made-up prompt for the demo"
+ },
+ {
+  "id": "q.chapter.4.word",
+  "value": "best",
+  "source": "sample data, made up for the demo",
+  "period": "2026-07-30 02:18",
+  "how": "the word that the pen marks; a part of the quote"
+ },
+ {
+  "id": "q.chapter.5",
+  "value": "ultrathink. then build the boring version",
+  "source": "sample data, made up for the demo",
+  "period": "2026-09-14 04:02",
+  "how": "a made-up prompt for the demo"
+ },
+ {
+  "id": "q.chapter.5.word",
+  "value": "boring",
+  "source": "sample data, made up for the demo",
+  "period": "2026-09-14 04:02",
+  "how": "the word that the pen marks; a part of the quote"
+ },
+ {
+  "id": "q.chapter.6",
+  "value": "ship it. we fix it in prod",
+  "source": "sample data, made up for the demo",
+  "period": "2026-11-27 01:31",
+  "how": "a made-up prompt for the demo"
+ },
+ {
+  "id": "q.chapter.6.word",
+  "value": "prod",
+  "source": "sample data, made up for the demo",
+  "period": "2026-11-27 01:31",
+  "how": "the word that the pen marks; a part of the quote"
+ },
+ {
+  "id": "q.ending",
+  "value": "now make me a wrapped of my whole year. make it insane",
+  "source": "sample data, made up for the demo",
+  "period": "2026-12-06 03:58",
+  "how": "a made-up prompt for the demo"
+ },
+ {
+  "id": "q.ending.word",
+  "value": "insane",
+  "source": "sample data, made up for the demo",
+  "period": "2026-12-06 03:58",
+  "how": "the word that the pen marks; a part of the quote"
+ },
+ {
+  "id": "top.prompt.1",
+  "value": "continue",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "the typed prompt, trimmed and lowercased, that is repeated word for word"
+ },
+ {
+  "id": "top.prompt.1.count",
+  "value": 7412,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "typed prompts equal to rank 1 after trim and lower case"
+ },
+ {
+  "id": "top.prompt.2",
+  "value": "go",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "the typed prompt, trimmed and lowercased, that is repeated word for word"
+ },
+ {
+  "id": "top.prompt.2.count",
+  "value": 5980,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "typed prompts equal to rank 2 after trim and lower case"
+ },
+ {
+  "id": "top.prompt.3",
+  "value": "yes",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "the typed prompt, trimmed and lowercased, that is repeated word for word"
+ },
+ {
+  "id": "top.prompt.3.count",
+  "value": 4215,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "typed prompts equal to rank 3 after trim and lower case"
+ },
+ {
+  "id": "top.prompt.4",
+  "value": "ship it",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "the typed prompt, trimmed and lowercased, that is repeated word for word"
+ },
+ {
+  "id": "top.prompt.4.count",
+  "value": 2604,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "typed prompts equal to rank 4 after trim and lower case"
+ },
+ {
+  "id": "top.prompt.5",
+  "value": "fix it",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "the typed prompt, trimmed and lowercased, that is repeated word for word"
+ },
+ {
+  "id": "top.prompt.5.count",
+  "value": 1190,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "typed prompts equal to rank 5 after trim and lower case"
+ },
+ {
+  "id": "phrase.please",
+  "value": 11204,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "typed prompts that contain \"please\" at least once"
+ },
+ {
+  "id": "phrase.please.first",
+  "value": "2026-01-01 00:31",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "local time of the first match"
+ },
+ {
+  "id": "phrase.thanks",
+  "value": 8731,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "typed prompts that contain \"thanks\" at least once"
+ },
+ {
+  "id": "phrase.thanks.first",
+  "value": "2026-01-01 00:49",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "local time of the first match"
+ },
+ {
+  "id": "phrase.sorry",
+  "value": 214,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "typed prompts that contain \"sorry\" at least once"
+ },
+ {
+  "id": "phrase.sorry.first",
+  "value": "2026-01-04 02:10",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "local time of the first match"
+ },
+ {
+  "id": "phrase.better",
+  "value": 6410,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "typed prompts that contain \"better\" at least once"
+ },
+ {
+  "id": "phrase.better.first",
+  "value": "2026-01-01 01:15",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "local time of the first match"
+ },
+ {
+  "id": "phrase.wayBetter",
+  "value": 1388,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "typed prompts that contain \"wayBetter\" at least once"
+ },
+ {
+  "id": "phrase.wayBetter.first",
+  "value": "2026-01-02 23:41",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "local time of the first match"
+ },
+ {
+  "id": "phrase.perfect",
+  "value": 2975,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "typed prompts that contain \"perfect\" at least once"
+ },
+ {
+  "id": "phrase.perfect.first",
+  "value": "2026-01-01 02:02",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "local time of the first match"
+ },
+ {
+  "id": "phrase.wrong",
+  "value": 1902,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "typed prompts that contain \"wrong\" at least once"
+ },
+ {
+  "id": "phrase.wrong.first",
+  "value": "2026-01-01 01:37",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "local time of the first match"
+ },
+ {
+  "id": "phrase.again",
+  "value": 4477,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "typed prompts that contain \"again\" at least once"
+ },
+ {
+  "id": "phrase.again.first",
+  "value": "2026-01-01 00:44",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "local time of the first match"
+ },
+ {
+  "id": "phrase.fix",
+  "value": 21036,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "typed prompts that contain \"fix\" at least once"
+ },
+ {
+  "id": "phrase.fix.first",
+  "value": "2026-01-01 00:20",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "local time of the first match"
+ },
+ {
+  "id": "phrase.commit",
+  "value": 9840,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "typed prompts that contain \"commit\" at least once"
+ },
+ {
+  "id": "phrase.commit.first",
+  "value": "2026-01-01 00:58",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "local time of the first match"
+ },
+ {
+  "id": "phrase.question",
+  "value": 14220,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "typed prompts that contain \"question\" at least once"
+ },
+ {
+  "id": "phrase.question.first",
+  "value": "2026-01-01 00:09",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "local time of the first match"
+ },
+ {
+  "id": "phrase.simpler",
+  "value": 1106,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "typed prompts that contain \"simpler\" at least once"
+ },
+ {
+  "id": "phrase.simpler.first",
+  "value": "2026-01-03 03:12",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "local time of the first match"
+ },
+ {
+  "id": "slash.top",
+  "value": "/clear",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "the built-in command that starts the most prompts"
+ },
+ {
+  "id": "slash.top.count",
+  "value": 6118,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "prompts that start with /clear"
+ },
+ {
+  "id": "slash.top.first",
+  "value": "2026-01-01 01:47",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "local time of the first prompt that starts with /clear"
+ },
+ {
+  "id": "tx.model.1",
+  "value": "Opus 5.5",
+  "source": "sample data, made up for the demo",
+  "period": "2026-11-01..2026-12-06",
+  "how": "models ranked by assistant messages in the transcripts on disk"
+ },
+ {
+  "id": "tx.model.1.messages",
+  "value": 214380,
+  "source": "sample data, made up for the demo",
+  "period": "2026-11-01..2026-12-06",
+  "how": "assistant messages of that model"
+ },
+ {
+  "id": "tx.model.1.pct",
+  "value": 52,
+  "source": "sample data, made up for the demo",
+  "period": "2026-11-01..2026-12-06",
+  "how": "percent of all assistant messages, rounded"
+ },
+ {
+  "id": "tx.model.2",
+  "value": "Fable 5.2",
+  "source": "sample data, made up for the demo",
+  "period": "2026-11-01..2026-12-06",
+  "how": "models ranked by assistant messages in the transcripts on disk"
+ },
+ {
+  "id": "tx.model.2.messages",
+  "value": 123610,
+  "source": "sample data, made up for the demo",
+  "period": "2026-11-01..2026-12-06",
+  "how": "assistant messages of that model"
+ },
+ {
+  "id": "tx.model.2.pct",
+  "value": 30,
+  "source": "sample data, made up for the demo",
+  "period": "2026-11-01..2026-12-06",
+  "how": "percent of all assistant messages, rounded"
+ },
+ {
+  "id": "tx.model.3",
+  "value": "Sonnet 5.5",
+  "source": "sample data, made up for the demo",
+  "period": "2026-11-01..2026-12-06",
+  "how": "models ranked by assistant messages in the transcripts on disk"
+ },
+ {
+  "id": "tx.model.3.messages",
+  "value": 61880,
+  "source": "sample data, made up for the demo",
+  "period": "2026-11-01..2026-12-06",
+  "how": "assistant messages of that model"
+ },
+ {
+  "id": "tx.model.3.pct",
+  "value": 15,
+  "source": "sample data, made up for the demo",
+  "period": "2026-11-01..2026-12-06",
+  "how": "percent of all assistant messages, rounded"
+ },
+ {
+  "id": "tx.model.4",
+  "value": "Haiku 5.5",
+  "source": "sample data, made up for the demo",
+  "period": "2026-11-01..2026-12-06",
+  "how": "models ranked by assistant messages in the transcripts on disk"
+ },
+ {
+  "id": "tx.model.4.messages",
+  "value": 12130,
+  "source": "sample data, made up for the demo",
+  "period": "2026-11-01..2026-12-06",
+  "how": "assistant messages of that model"
+ },
+ {
+  "id": "tx.model.4.pct",
+  "value": 3,
+  "source": "sample data, made up for the demo",
+  "period": "2026-11-01..2026-12-06",
+  "how": "percent of all assistant messages, rounded"
+ },
+ {
+  "id": "sc.model.1",
+  "value": "Opus 4.6",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-04-03",
+  "how": "the model with the most tokens in the stats cache"
+ },
+ {
+  "id": "sc.model.1.tokens",
+  "value": 388104220,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-04-03",
+  "how": "tokens of that model"
+ },
+ {
+  "id": "tokens.output",
+  "value": 4271904118,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "output tokens per day, summed"
+ },
+ {
+  "id": "tokens.source",
+  "value": "your Claude Code transcripts",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "the source with the longest period that counts output tokens"
+ },
+ {
+  "id": "git.commits",
+  "value": 21604,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "commits of 2026 with you as the author"
+ },
+ {
+  "id": "git.commits.claude",
+  "value": 19870,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "of those, commits with a Co-Authored-By: Claude line"
+ },
+ {
+  "id": "git.repos",
+  "value": 318,
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "repos with at least one such commit"
+ },
+ {
+  "id": "git.topDay",
+  "value": "2026-10-31",
+  "source": "sample data, made up for the demo",
+  "period": "2026-01-01..2026-12-06",
+  "how": "day with most commits"
+ },
+ {
+  "id": "git.topDay.commits",
+  "value": 611,
+  "source": "sample data, made up for the demo",
+  "period": "2026-10-31",
+  "how": "commits on that day"
+ }
+]

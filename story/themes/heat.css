@@ -1,0 +1,5 @@
+/* Heat (options/01-heat): thermal ramp, Archivo wide, cream lines, hot yellow numbers, a cold blue pen */
+html[data-look="heat"] { --display: 'Archivo'; --body: 'Archivo'; --pen: #2272ff; --fg: #fff1cf; --hi: #ffd56a; --hot: #ff8a1e; --on-hot: #140608; --alt: #c9b8ff; --ground: #05040a; --surround: #07050c; }
+html[data-look="heat"][data-theme] { --acc: #fff1cf; --acc-soft: #a99cc9; }
+/* Archivo runs wider than Mona Sans at the same stretch: the setup lines step down to keep their line breaks */
+html[data-look="heat"] .slide .t-m { font-stretch: 106%; }

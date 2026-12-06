@@ -1,0 +1,99 @@
+/* Shared by every look except Voice. Voice keeps the hand-set colors of the slides; the other looks take their
+   fonts and their hue-tied colors from the variables of their pack (src/themes/<name>.css).
+   A pack sets on html[data-look="<name>"]:
+     --display, --body, --mono  the font families (big type, small text, typed prompts)
+     --pen                      the ink of the pen
+     --fg                       plain light text     --hi    the hero numbers and lines
+     --hot, --on-hot            one strong accent (a stamp, a streak, the sun) and the text on it
+     --alt                      a second accent (the moon of the clock)      --ground, --surround   the darks
+   and per slide palette (html[data-look="<name>"][data-theme="key"] ...): --acc, --acc-soft. */
+
+/* the font files of all looks; a browser loads a file only when a look uses it */
+@font-face { font-family: 'Archivo'; src: url(fonts/archivo-latin-standard-normal.woff2) format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: block; }
+@font-face { font-family: 'Martian Mono'; src: url(fonts/martian-mono-latin-standard-normal.woff2) format('woff2'); font-weight: 100 800; font-stretch: 75% 112.5%; font-display: block; }
+@font-face { font-family: 'Unbounded'; src: url(fonts/unbounded-latin-wght-normal.woff2) format('woff2'); font-weight: 200 900; font-display: block; }
+@font-face { font-family: 'Figtree'; src: url(fonts/figtree-latin-wght-normal.woff2) format('woff2'); font-weight: 300 900; font-display: block; }
+@font-face { font-family: 'Roboto Flex'; src: url(fonts/roboto-flex-latin-full-normal.woff2) format('woff2'); font-weight: 100 1000; font-stretch: 25% 151%; font-display: block; }
+@font-face { font-family: 'Saira'; src: url(fonts/saira-latin-standard-normal.woff2) format('woff2'); font-weight: 100 900; font-stretch: 50% 125%; font-display: block; }
+@font-face { font-family: 'Departure Mono'; src: url(fonts/departure-mono.woff2) format('woff2'); font-weight: 400; font-display: block; }
+
+:where(html:not([data-look="voice"])) { --display: 'Mona Sans'; --body: 'Mona Sans'; --mono: var(--body); --hi: #f6f4ff; --hot: #f6c453; --on-hot: #0b0b0d; --alt: var(--acc); --ground: #09090c; --surround: #050507; }
+
+/* the ground and the surround */
+html:not([data-look="voice"]), html:not([data-look="voice"]) body, html:not([data-look="voice"]) #surround { background: var(--surround); }
+html:not([data-look="voice"]) #stage { background: var(--ground); }
+
+/* type: the display family carries the slides; small text and the chrome use the body family */
+html:not([data-look="voice"]) body { font-family: var(--body), system-ui, sans-serif; }
+html:not([data-look="voice"]) .slide, html:not([data-look="voice"]) .slide-share .card { font-family: var(--display), system-ui, sans-serif; }
+html:not([data-look="voice"]) :is(.slide .t-s, .slide-better .tile .k, .slide-share .nm, .slide-share .c-foot) { font-family: var(--body), system-ui, sans-serif; }
+html:not([data-look="voice"]) :is(.slide-dayone .typedbox, .slide-ending .typedbox, .slide-goal .cmd, .slide-words .rcpt) { font-family: var(--mono), ui-monospace, monospace; }
+
+/* a setup line keeps the margins of the stage, whatever the width of the font */
+html:not([data-look="voice"]) .slide .t-m { max-width: calc(var(--u) * 344); margin-inline: auto; text-wrap: balance; }
+html:not([data-look="voice"]) .slide .t-s { text-wrap: pretty; }
+
+/* the hero numbers and lines, and plain light text */
+html:not([data-look="voice"]) :is(.slide-cover .count, .slide-dayone .time, .slide-dayone .big, .slide-climb .total, .slide-climb .hv, .slide-days .big, .slide-guess .big, .slide-fleet .big, .slide-words .go, .slide-better .big, .slide-spelling .n, .slide-manners .cn, .slide-tokens .big, .slide-commits .big, .slide-ending .big, .slide-share .c-n, .slide-share .c-why) { color: var(--hi); }
+html:not([data-look="voice"]) :is(.slide-fleet .meaning b, .slide-spelling .sp.ok, .slide-spelling .lbl, .slide-spelling .win .num.done, .slide-manners .cw, .slide-clock .label, .slide-clock .hr, .slide-clock .nl, .slide-models .setup, .slide-commits .claude b, .slide-goal .cmd, .slide-share .nm) { color: var(--fg); }
+html:not([data-look="voice"]) .slide-dayone .big .ln-0, html:not([data-look="voice"]) .slide-dayone .big .ln-1 { color: var(--acc); }
+html:not([data-look="voice"]) .slide-manners .c1 .cn, html:not([data-look="voice"]) .slide-manners .c1 .cw { color: var(--acc); }
+html:not([data-look="voice"]) .slide-spelling .lose .lbl { color: var(--acc); }
+
+/* the cover and the card lockup: dark letters with a light rim */
+html:not([data-look="voice"]) .slide-cover .title, html:not([data-look="voice"]) .slide-share .c-lock { color: var(--ground); -webkit-text-stroke-color: var(--hi); }
+
+/* typed prompts and dark panels take the ground of the look */
+html:not([data-look="voice"]) :is(.slide-dayone .typedbox, .slide-ending .typedbox) { color: var(--fg); background: color-mix(in srgb, var(--ground) 70%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--acc) 18%, transparent); }
+html:not([data-look="voice"]) .slide-fleet .tile { background: color-mix(in srgb, var(--ground) 84%, transparent); }
+html:not([data-look="voice"]) :is(.slide-fleet .big, .slide-fleet .lbl) { text-shadow: 0 0 calc(var(--u) * 30) color-mix(in srgb, var(--ground) 92%, transparent); }
+html:not([data-look="voice"]) .slide-guess .pick { background: color-mix(in srgb, var(--ground) 62%, transparent); }
+html:not([data-look="voice"]) .slide-guess .pick.picked { background: color-mix(in srgb, var(--acc) 20%, color-mix(in srgb, var(--ground) 62%, transparent)); }
+html:not([data-look="voice"]) .slide-guess.revealed .pick[data-pick="answer"] { color: var(--ground); }
+
+/* 4 climb: the columns of light take the slide hue */
+html:not([data-look="voice"]) .slide-climb .bar i { background: linear-gradient(to top, color-mix(in srgb, var(--acc) 20%, transparent), color-mix(in srgb, var(--acc) 78%, transparent)); box-shadow: 0 0 calc(var(--u) * 12) color-mix(in srgb, var(--acc) 28%, transparent); }
+html:not([data-look="voice"]) .slide-climb .bm { color: var(--acc); background: color-mix(in srgb, var(--acc) 18%, transparent); }
+html:not([data-look="voice"]) .slide-climb .peak .bar i { background: linear-gradient(to top, color-mix(in srgb, var(--hi) 55%, transparent), var(--hi)); box-shadow: 0 0 calc(var(--u) * 12) color-mix(in srgb, var(--hi) 55%, transparent); }
+html:not([data-look="voice"]) .slide-climb.lit .peak .bar i { background: linear-gradient(to top, color-mix(in srgb, var(--hi) 80%, var(--acc)), var(--hi)); box-shadow: 0 0 calc(var(--u) * 14) var(--hi), 0 0 calc(var(--u) * 44) color-mix(in srgb, var(--hi) 75%, transparent); }
+html:not([data-look="voice"]) .slide-climb .peak .bm { background: var(--hi); color: var(--ground); }
+html:not([data-look="voice"]) .slide-climb .hm { color: var(--acc); }
+html:not([data-look="voice"]) .slide-climb .part .bar i { background: none; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--acc) 55%, transparent); }
+html:not([data-look="voice"]) .slide-climb .part .bm { background: none; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--acc) 35%, transparent); }
+
+/* 5 days: the run glows in the hot accent */
+html:not([data-look="voice"]) .slide-days .c.day[data-s="2"] { background: var(--fg); }
+html:not([data-look="voice"]) .slide-days .c.day[data-s="3"] { background: var(--hot); box-shadow: 0 0 calc(var(--u) * 7) color-mix(in srgb, var(--hot) 75%, transparent); }
+html:not([data-look="voice"]) .slide-days .meaning .n { color: var(--hot); }
+
+/* 7 goal: the terminal and the stamp */
+html:not([data-look="voice"]) .slide-goal .term { background: color-mix(in srgb, var(--ground) 92%, transparent); }
+html:not([data-look="voice"]) .slide-goal .cmd .pr { color: var(--hot); }
+html:not([data-look="voice"]) .slide-goal .cmd .caret { background: var(--hot); }
+html:not([data-look="voice"]) .slide-goal .sb { border-color: var(--hot); color: var(--hot); background: color-mix(in srgb, var(--ground) 40%, transparent); box-shadow: inset 0 0 0 calc(var(--u) * 2.5) color-mix(in srgb, var(--ground) 55%, transparent); }
+html:not([data-look="voice"]) .slide-goal .sb .n { color: var(--hot); }
+
+/* 11 better: the verdict tiles in the hues of the look */
+html:not([data-look="voice"]) .slide-better .t0 { background: var(--acc); color: var(--ground); }
+html:not([data-look="voice"]) .slide-better .t1 { background: var(--fg); color: var(--ground); }
+html:not([data-look="voice"]) .slide-better .t2 { background: var(--hot); color: var(--on-hot); }
+html:not([data-look="voice"]) .slide-better .t3 { background: color-mix(in srgb, var(--acc) 58%, var(--ground)); color: var(--fg); }
+html:not([data-look="voice"]) .slide-better .t4 { background: color-mix(in srgb, var(--hot) 42%, var(--ground)); color: var(--fg); }
+html:not([data-look="voice"]) .slide-better .t5 { background: var(--ground); color: var(--acc); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--acc) 55%, transparent); }
+
+/* 12 spelling, 13 manners, 17 commits: the winning bar and the lit dots */
+html:not([data-look="voice"]) .slide-spelling .bar { background: var(--fg); }
+html:not([data-look="voice"]) .slide-spelling .lose .bar { background: color-mix(in srgb, var(--acc) 48%, transparent); }
+html:not([data-look="voice"]) .slide-manners .bar i { background: var(--fg); }
+html:not([data-look="voice"]) .slide-manners .c1 .bar i { background: color-mix(in srgb, var(--acc) 55%, transparent); }
+html:not([data-look="voice"]) .slide-commits .d.cl.on { background: var(--fg); }
+
+/* 14 clock: the sun is the hot accent, the moon the second one */
+html:not([data-look="voice"]) .slide-clock { --sun: var(--hot); --moon: var(--alt); }
+html:not([data-look="voice"]) .slide-clock .hb.pk { stroke: var(--fg); }
+html:not([data-look="voice"]) .slide-clock.lit .hb.pk { filter: drop-shadow(0 0 6px color-mix(in srgb, var(--moon) 85%, transparent)); }
+html:not([data-look="voice"]) .slide-clock.arc .hb.top { filter: drop-shadow(0 0 5px color-mix(in srgb, var(--hot) 70%, transparent)); }
+html:not([data-look="voice"]) .slide-clock.arc .hb.top.pk { stroke: var(--fg); filter: drop-shadow(0 0 8px color-mix(in srgb, var(--hot) 95%, transparent)); }
+html:not([data-look="voice"]) .slide-clock.night .hb.top.pk { stroke: var(--fg); filter: drop-shadow(0 0 5px color-mix(in srgb, var(--hot) 60%, transparent)); }
+html:not([data-look="voice"]) .slide-clock.night .hb.ngt.on { filter: drop-shadow(0 0 6px color-mix(in srgb, var(--moon) 90%, transparent)); }
+html:not([data-look="voice"]) .slide-clock .flare { stroke: var(--moon); }

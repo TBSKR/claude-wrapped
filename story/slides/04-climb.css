@@ -1,0 +1,25 @@
+/* 4 climb: twelve columns of light in the lime family; November is the hero, December an outline */
+.slide-climb .total { margin-top: calc(var(--u) * 8); color: #f1fbd2; opacity: 0; }
+.slide-climb .unit { margin-top: calc(var(--u) * 14); font-size: calc(var(--u) * 30); }
+.slide-climb .chart { position: relative; width: calc(var(--u) * 330); height: calc(var(--u) * clamp(166, (var(--dh, 693) - 693) * 0.2 + 166, 196)); margin-top: calc(var(--u) * 78); display: flex; align-items: stretch; gap: calc(var(--u) * 5); }
+.slide-climb .col { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+.slide-climb .bar { width: 100%; height: calc(var(--h) * (100% - var(--u) * 30)); }
+/* a quiet month: a soft column of lime light, brighter at the top */
+.slide-climb .bar i { display: block; height: 100%; border-radius: calc(var(--u) * 7); background: linear-gradient(to top, rgba(196, 240, 84, .2), rgba(214, 250, 118, .78)); box-shadow: 0 0 calc(var(--u) * 12) rgba(196, 240, 84, .28); transform: scaleY(var(--k, 0)); transform-origin: 50% 100%; }
+.slide-climb .bm { margin-top: calc(var(--u) * 6); width: calc(var(--u) * 24); height: calc(var(--u) * 24); border-radius: 50%; display: grid; place-items: center; font-size: calc(var(--u) * 12); font-weight: 800; font-stretch: 110%; line-height: 1; color: #e9fbb0; background: rgba(196, 240, 84, .18); opacity: var(--k, 0); }
+/* the hero month */
+.slide-climb .peak .bar i { background: linear-gradient(to top, rgba(232, 250, 170, .55), #f6ffd6); box-shadow: 0 0 calc(var(--u) * 12) rgba(220, 243, 138, .55); transition: box-shadow .5s ease, background .5s ease; }
+.slide-climb.lit .peak .bar i { background: linear-gradient(to top, #dcf38a, #fbffe8); box-shadow: 0 0 calc(var(--u) * 14) #dcf38a, 0 0 calc(var(--u) * 44) rgba(220, 243, 138, .75); }
+.slide-climb .peak .bm { background: #e9fba6; color: #121a04; }
+.slide-climb .hero { position: absolute; right: calc(var(--u) * -4); bottom: calc(100% + var(--u) * 10); display: flex; flex-direction: column; align-items: flex-end; text-align: right; white-space: nowrap; }
+.slide-climb .hm { font-size: calc(var(--u) * 15); font-weight: 800; font-stretch: 112%; letter-spacing: .1em; text-transform: uppercase; color: #dcf38a; line-height: 1; }
+.slide-climb .hv { margin-top: calc(var(--u) * 3); font-size: calc(var(--u) * 40); font-weight: 900; font-stretch: 125%; letter-spacing: -.035em; line-height: .9; color: #f6ffd6; }
+/* December holds six days: an outline, light and quiet */
+.slide-climb .part .bar i { background: none; box-shadow: inset 0 0 0 1.5px rgba(220, 243, 138, .55); }
+.slide-climb .part .bm { background: none; box-shadow: inset 0 0 0 1.5px rgba(220, 243, 138, .35); }
+.slide-climb.measuring .col { --k: 1 !important; }
+.slide-climb .meaning { max-width: calc(var(--u) * 330); margin-top: calc(var(--u) * 36); }
+/* an early peak: its name and count hang to the right of the column, so they stay on the stage */
+.slide-climb .hero.early { right: auto; left: calc(var(--u) * -4); align-items: flex-start; text-align: left; }
+/* a month with no data: no column, only its letter, dim */
+.slide-climb .none .bm { opacity: calc(var(--k, 0) * .4); }

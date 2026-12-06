@@ -1,0 +1,18 @@
+/* 8 guess */
+.slide-guess .qwrap { width: calc(var(--u) * 334); }
+.slide-guess .question { font-size: calc(var(--u) * 26); font-stretch: 112%; line-height: 1; }
+.slide-guess .answer { position: relative; width: 100%; height: calc(var(--u) * 190); margin-top: calc(var(--u) * 24); }
+.slide-guess .qmark, .slide-guess .big { font-size: calc(var(--u) * 180); position: absolute; left: 0; right: 0; top: 0; }
+.slide-guess .big { color: #ece8ff; }
+.slide-guess .qmark { color: color-mix(in srgb, var(--acc) 85%, transparent); }
+.slide-guess .sub { position: absolute; left: 0; right: 0; top: calc(var(--u) * 160); }
+.slide-guess .hint { margin-top: calc(var(--u) * 12); }
+.slide-guess .picks { width: calc(var(--u) * 290); margin-top: calc(var(--u) * 10); display: grid; gap: calc(var(--u) * 9); }
+.slide-guess .pick { height: calc(var(--u) * 44); border-radius: 99px; background: rgba(11, 10, 22, .6); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--acc) 50%, transparent); color: var(--acc); font-size: calc(var(--u) * 16.5); font-weight: 750; font-stretch: 112%; letter-spacing: -.005em; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); transition: background .25s ease, box-shadow .25s ease; }
+.slide-guess .pick .pl { display: inline-block; }
+.slide-guess .pick.picked { background: color-mix(in srgb, var(--acc) 20%, rgba(11, 10, 22, .6)); box-shadow: inset 0 0 0 1.5px var(--acc); }
+.slide-guess .pick.wrong .pl { animation: guess-shake .44s cubic-bezier(.36, .07, .19, .97) both; }
+.slide-guess.revealed .pick:not(.picked):not([data-pick="answer"]) { color: var(--acc-soft); }
+/* the right answer lights up: a filled pill in the slide color, dark text, a glow */
+.slide-guess.revealed .pick[data-pick="answer"] { background: var(--acc); box-shadow: inset 0 0 0 1.5px var(--acc), 0 0 calc(var(--u) * 26) color-mix(in srgb, var(--acc) 60%, transparent); color: #0b0a15; transition: background .35s ease .45s, box-shadow .35s ease .45s, color .35s ease .45s; }
+@keyframes guess-shake { 15%, 85% { transform: translateX(-2px); } 30%, 70% { transform: translateX(4px); } 45%, 60% { transform: translateX(-6px); } }

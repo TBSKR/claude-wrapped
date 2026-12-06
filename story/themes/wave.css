@@ -1,0 +1,3 @@
+/* Wave (options/08-wave): Saira heavy and wide, warm white type, one signal red (the pen) */
+html[data-look="wave"] { --display: 'Saira'; --body: 'Saira'; --pen: #ff3b22; --fg: #f2ede4; --hi: #f2ede4; --hot: #e8341f; --on-hot: #ffffff; --alt: #f5b59a; --ground: #0d0c0b; --surround: #070606; }
+html[data-look="wave"][data-theme] { --acc: #f2ede4; --acc-soft: #a8a197; }

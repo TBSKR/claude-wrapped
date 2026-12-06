@@ -1,0 +1,11 @@
+/* 17 commits */
+.slide-commits .stk { display: flex; flex-direction: column; align-items: center; }
+.slide-commits .big { margin-top: calc(var(--u) * 6); color: #ecfff8; }
+.slide-commits .unit { margin-top: calc(var(--u) * 16); font-size: calc(var(--u) * 30); }
+.slide-commits .dots { display: grid; grid-template-columns: repeat(20, calc(var(--u) * 9)); grid-auto-rows: calc(var(--u) * 9); gap: calc(var(--u) * 5); margin-top: calc(var(--u) * 30); }
+.slide-commits .d { display: block; border-radius: 50%; background: color-mix(in srgb, var(--acc) 30%, transparent); opacity: 0; transition: background .25s ease, box-shadow .25s ease, scale .25s ease; }
+.slide-commits .d.cl.on { background: #e6fff6; box-shadow: 0 0 calc(var(--u) * 7) color-mix(in srgb, var(--acc) 80%, transparent); }
+.slide-commits .claude { margin-top: calc(var(--u) * 22); }
+.slide-commits .claude b { font-weight: 900; color: #ecfff8; }
+.slide-commits .more { margin-top: calc(var(--u) * 10); max-width: calc(var(--u) * 310); }
+.slide-commits.measuring .d { translate: none !important; }

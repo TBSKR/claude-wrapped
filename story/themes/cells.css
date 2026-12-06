@@ -1,0 +1,6 @@
+/* Cells (options/09-cells): Mona Sans wide, bone type, orange numbers, Departure Mono on the typed text, a violet pen */
+html[data-look="cells"] { --mono: 'Departure Mono'; --pen: #7b4dff; --fg: #fff8ec; --hi: #ff6a2a; --hot: #ffb033; --on-hot: #1a0e04; --alt: #a98bff; --ground: #0e0e10; --surround: #060607; }
+html[data-look="cells"][data-theme] { --acc: #fff8ec; --acc-soft: #a9a49c; }
+html[data-look="cells"] :is(.slide-dayone .typedbox, .slide-ending .typedbox) { font-size: calc(var(--u) * 15); font-weight: 400; line-height: 1.35; }
+html[data-look="cells"] .slide-goal .cmd { font-weight: 400; }
+html[data-look="cells"] .slide-words .rr { font-weight: 400; }

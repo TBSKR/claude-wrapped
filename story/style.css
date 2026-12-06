@@ -1,0 +1,89 @@
+/* Claude Wrapped 2026: the frame. Slides own their look; this file owns the stage, the bars, the chrome, the receipt and the surround. */
+@font-face { font-family: 'Mona Sans'; src: url(fonts/mona-sans-latin-standard-normal.woff2) format('woff2'); font-weight: 200 900; font-stretch: 75% 125%; font-display: block; }
+@font-face { font-family: 'Pen'; src: url(fonts/shadows-into-light-two-latin-400-normal.woff2) format('woff2'); font-display: block; }
+:root {
+  --bg: #09090c; --fg: #f2f4f7; --pen: #ff3b2e;
+  --acc: #c9c2ff; --acc-soft: #a9a2dc; --accent: var(--acc);
+  --stage-w: min(100vw, calc(100dvh * 9 / 16));
+  --stage-h: min(100dvh, calc(100vw * 16 / 9));
+  --u: calc(var(--stage-w) / 390); /* 1 design px at 390 wide */
+  color-scheme: dark;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #050507; color: var(--fg); overflow: hidden; -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; }
+body { display: grid; place-items: center; font-family: 'Mona Sans', system-ui, sans-serif; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+
+/* desktop surround: a slow, dim echo of the slide hue */
+#surround { position: fixed; inset: 0; overflow: hidden; background: #050507; }
+#surround::before { content: ''; position: absolute; inset: -20%; background: radial-gradient(38% 46% at 32% 40%, var(--acc), transparent 70%), radial-gradient(34% 42% at 72% 64%, var(--acc-soft), transparent 70%); opacity: .16; filter: blur(70px); animation: drift 22s ease-in-out infinite alternate; transition: background .8s ease; }
+@keyframes drift { to { transform: translate3d(4%, -3%, 0) rotate(6deg) scale(1.08); } }
+
+/* a phone in portrait that is taller than 9:16 gets the whole screen, like the Wrapped app; the design stays 390 wide */
+@media (max-width: 699px) and (max-aspect-ratio: 9/16) { :root { --stage-w: 100vw; --stage-h: 100dvh; } }
+#stage { position: relative; width: var(--stage-w); height: var(--stage-h); overflow: hidden; background: var(--bg); isolation: isolate; container-type: size; user-select: none; -webkit-user-select: none; }
+@media (min-width: 700px) { #stage { height: min(calc(100dvh - 48px), calc(100vw * 16 / 9)); width: calc(min(calc(100dvh - 48px), calc(100vw * 16 / 9)) * 9 / 16); --stage-w: calc(min(calc(100dvh - 48px), calc(100vw * 16 / 9)) * 9 / 16); border-radius: calc(var(--u) * 22); box-shadow: 0 40px 120px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.06); } }
+
+#field { position: absolute; inset: 0; width: 100%; height: 100%; display: block; z-index: 0; }
+#slides { position: absolute; inset: 0; }
+.slide { position: absolute; inset: 0; visibility: hidden; overflow: hidden; }
+.slide.on { visibility: visible; }
+html.verify .slide { position: relative; visibility: visible; height: var(--stage-h); }
+html.verify #stage { overflow: visible; height: auto; }
+html.verify body, html.verify { overflow: visible; height: auto; display: block; }
+
+#tapzones { position: absolute; inset: 0; z-index: 5; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.slide [data-interactive], .slide button, .slide a { position: relative; z-index: 6; }
+/* each slide is its own stacking context (the pen sits under the type), so a z-index inside a slide cannot lift a
+   control above the tap layer. The slide layer goes above the tap layer instead and lets clicks pass through;
+   only real controls catch them. */
+#slides { z-index: 6; pointer-events: none; }
+.slide { pointer-events: none; }
+.slide [data-interactive], .slide button, .slide a, .slide input { pointer-events: auto; }
+/* the bottom bar spans the stage width over the cover's Start button: only its own controls catch clicks */
+#chrome { pointer-events: none; }
+#chrome button { pointer-events: auto; }
+
+/* story bars */
+#bars { position: absolute; top: calc(var(--u) * 9); left: calc(var(--u) * 10); right: calc(var(--u) * 10); display: flex; gap: calc(var(--u) * 3); z-index: 8; pointer-events: none; }
+#bars i { flex: 1; height: calc(var(--u) * 2.5); border-radius: 2px; background: rgba(242, 244, 247, .24); overflow: hidden; }
+#bars b { display: block; height: 100%; background: var(--fg); transform-origin: left; transform: scaleX(0); }
+#bars i.done b { transform: scaleX(1) !important; }
+html.paused #bars b { opacity: .55; }
+
+/* chrome: sound at the top right; next, share and receipt at the bottom */
+#chrome-top { position: absolute; top: calc(var(--u) * 22); right: calc(var(--u) * 12); z-index: 9; }
+#chrome { position: absolute; left: calc(var(--u) * 14); right: calc(var(--u) * 14); bottom: calc(var(--u) * 28); height: calc(var(--u) * 40); z-index: 9; display: flex; align-items: center; justify-content: center; }
+.ctl.round { width: calc(var(--u) * 38); height: calc(var(--u) * 38); border-radius: 50%; display: grid; place-items: center; background: rgba(14, 14, 18, .52); box-shadow: inset 0 0 0 1px rgba(255,255,255,.09); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); transition: transform .15s ease, background .2s ease; }
+.ctl.round:active { transform: scale(.92); }
+.ctl svg { width: calc(var(--u) * 20); height: calc(var(--u) * 20); fill: none; stroke: var(--fg); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+#btn-sound .spk { fill: var(--fg); stroke: none; }
+#btn-sound .ico-on { display: none; } html.sound-on #btn-sound .ico-on { display: inline; } html.sound-on #btn-sound .ico-off { display: none; }
+#btn-sound { width: calc(var(--u) * 34); height: calc(var(--u) * 34); }
+.next-wrap { position: absolute; left: 0; bottom: 0; display: grid; justify-items: center; gap: calc(var(--u) * 5); }
+.next-tag { font-size: calc(var(--u) * 9); font-weight: 600; letter-spacing: .01em; padding: calc(var(--u) * 2) calc(var(--u) * 5); border-radius: calc(var(--u) * 4); background: rgba(14, 14, 18, .58); box-shadow: inset 0 0 0 1px rgba(255,255,255,.09); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); color: var(--fg); pointer-events: none; }
+#btn-receipt { position: absolute; right: 0; bottom: 0; }
+.pill { height: calc(var(--u) * 40); padding: 0 calc(var(--u) * 20); border-radius: 99px; background: #fff; color: #0b0b0d; font-size: calc(var(--u) * 13.5); font-weight: 700; font-stretch: 100%; letter-spacing: -.005em; box-shadow: 0 calc(var(--u) * 6) calc(var(--u) * 24) rgba(0,0,0,.35); transition: transform .15s ease; }
+.pill:active { transform: scale(.95); }
+html[data-slide="share"] #btn-share, html[data-slide="cover"] #btn-share { opacity: 0; pointer-events: none; }
+
+#unofficial { position: absolute; bottom: calc(var(--u) * 8); left: 50%; transform: translateX(-50%); white-space: nowrap; padding: calc(var(--u) * 2.5) calc(var(--u) * 9); border-radius: 99px; background: rgba(9, 9, 12, .62); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); text-align: center; font-size: calc(var(--u) * 8.5); font-weight: 500; color: rgba(242, 244, 247, .8); z-index: 8; pointer-events: none; letter-spacing: .02em; }
+
+/* receipt sheet: a plain dark sheet, the hard numbers behind the poster */
+.sheet { position: absolute; inset: 0; z-index: 20; display: flex; align-items: flex-end; background: rgba(0,0,0,0); pointer-events: none; transition: background .3s ease; }
+.sheet.open { background: rgba(0,0,0,.5); pointer-events: auto; }
+.sheet-card { position: relative; width: 100%; max-height: 74%; overflow: auto; background: #18181c; color: var(--fg); border-radius: calc(var(--u) * 20) calc(var(--u) * 20) 0 0; padding: calc(var(--u) * 14) calc(var(--u) * 20) calc(var(--u) * 28); transform: translateY(105%); transition: transform .42s cubic-bezier(.2,.9,.2,1); font-size: calc(var(--u) * 11.5); line-height: 1.42; box-shadow: 0 -1px 0 rgba(255,255,255,.08); }
+.sheet.open .sheet-card { transform: none; }
+.sheet-card .grip { display: block; width: calc(var(--u) * 36); height: calc(var(--u) * 4); border-radius: 4px; background: rgba(255,255,255,.22); margin: 0 auto calc(var(--u) * 10); }
+.sheet-card header { display: flex; justify-content: center; align-items: center; position: relative; margin-bottom: calc(var(--u) * 8); }
+.sheet-card header strong { font-size: calc(var(--u) * 24); font-weight: 900; font-stretch: 125%; letter-spacing: -.02em; color: var(--acc); }
+.sheet-card header button { position: absolute; right: 0; font-size: calc(var(--u) * 24); line-height: 1; color: rgba(242,244,247,.7); }
+.sheet-card .note { text-align: center; color: rgba(242,244,247,.72); padding-bottom: calc(var(--u) * 12); border-bottom: 1px solid rgba(255,255,255,.1); margin-bottom: calc(var(--u) * 6); }
+.sheet-card ol { list-style: none; display: grid; }
+.sheet-card li { display: grid; gap: 1px; padding: calc(var(--u) * 10) 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+.sheet-card li b { font-size: calc(var(--u) * 14); font-weight: 750; font-stretch: 110%; color: var(--fg); }
+.sheet-card li span { color: var(--acc); font-weight: 600; }
+.sheet-card li em { font-style: normal; color: rgba(242,244,247,.62); }
+.sheet-card .small { margin-top: calc(var(--u) * 12); text-align: center; color: rgba(242,244,247,.45); }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }

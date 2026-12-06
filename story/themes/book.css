@@ -1,0 +1,10 @@
+/* Book (options/04-book): Archivo black and wide, white type, a vermilion pen like a proof mark in a printed book */
+html[data-look="book"] { --display: 'Archivo'; --body: 'Archivo'; --pen: #ee3b20; --fg: #f7f7f3; --hi: #ffffff; --hot: #ff5a36; --on-hot: #140504; --alt: #b3c8ff; --ground: #0c0b0a; --surround: #060606; }
+html[data-look="book"][data-theme] { --acc: #f7f7f3; --acc-soft: #b9b6ae; }
+html[data-look="book"][data-theme="night"], html[data-look="book"][data-theme="pool"], html[data-look="book"][data-theme="listen"] { --acc: #e3eaff; --acc-soft: #a3aecb; }
+html[data-look="book"][data-theme="growth"], html[data-look="book"][data-theme="mint"], html[data-look="book"][data-theme="fleet"] { --acc: #ddf7ea; --acc-soft: #9fbfae; }
+html[data-look="book"][data-theme="ember"], html[data-look="book"][data-theme="citrus"] { --acc: #fff0cc; --acc-soft: #c8b48c; }
+html[data-look="book"][data-theme="berry"] { --acc: #f6e4ff; --acc-soft: #bba4c8; }
+html[data-look="book"][data-theme="key"], html[data-look="book"][data-theme="coral"] { --acc: #ffe9e1; --acc-soft: #c9a89c; }
+/* Archivo runs wider than Mona Sans at the same stretch: the setup lines step down to keep their line breaks */
+html[data-look="book"] .slide .t-m { font-stretch: 106%; }

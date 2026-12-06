@@ -1,0 +1,14 @@
+/* 10 words: one huge word, then a paper receipt with the runners-up */
+.slide-words .setup { max-width: calc(var(--u) * 290); }
+.slide-words .go { margin-top: calc(var(--u) * 4); font-weight: 900; font-stretch: 125%; letter-spacing: -.06em; line-height: .86; color: #f3ffc2; }
+.slide-words .go .bl { display: inline-block; width: 0; height: 0; vertical-align: baseline; }
+.slide-words .times { color: var(--acc); }
+.slide-words .rcpt { position: relative; width: calc(var(--u) * 236); margin-top: calc(var(--u) * 34); padding: calc(var(--u) * 14) calc(var(--u) * 18) calc(var(--u) * 20); background: #f8f6ec; color: #16180f; text-align: left; box-shadow: 0 calc(var(--u) * 16) calc(var(--u) * 34) rgba(0, 0, 0, .45); transform: rotate(1.5deg);
+  -webkit-mask: linear-gradient(#000 0 0) top / 100% calc(100% - var(--u) * 6) no-repeat, conic-gradient(from 135deg at 50% 0, #000 90deg, #0000 0) bottom / calc(var(--u) * 10) calc(var(--u) * 6) repeat-x;
+  mask: linear-gradient(#000 0 0) top / 100% calc(100% - var(--u) * 6) no-repeat, conic-gradient(from 135deg at 50% 0, #000 90deg, #0000 0) bottom / calc(var(--u) * 10) calc(var(--u) * 6) repeat-x; }
+.slide-words .rh { padding-bottom: calc(var(--u) * 8); margin-bottom: calc(var(--u) * 6); border-bottom: 1.5px dashed rgba(22, 24, 15, .5); font-size: calc(var(--u) * 10.5); font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: #4b5135; }
+.slide-words .rr { display: flex; align-items: baseline; gap: calc(var(--u) * 6); padding: calc(var(--u) * 4) 0; font-size: calc(var(--u) * 19); font-weight: 800; font-stretch: 100%; font-variant-numeric: tabular-nums; }
+.slide-words .rr .dots { flex: 1; border-bottom: 2px dotted rgba(22, 24, 15, .35); transform: translateY(calc(var(--u) * -4)); }
+.slide-words .rr .c { font-weight: 900; }
+/* a long runner-up wraps inside the receipt and keeps its count on the right */
+.slide-words .rr .w { min-width: 0; overflow-wrap: anywhere; }

@@ -1,0 +1,18 @@
+/* 11 better: the count, a wall of verdict tiles in the berry colors, then the line the pen edits */
+.slide-better .big { margin-top: calc(var(--u) * 8); color: #ffeefa; }
+.slide-better .lbl { margin-top: calc(var(--u) * 4); }
+.slide-better .tiles { display: grid; grid-template-columns: repeat(3, calc(var(--u) * 108)); gap: calc(var(--u) * 7); margin-top: calc(var(--u) * 24); transition: opacity .5s ease; }
+.slide-better .tile { display: flex; flex-direction: column; align-items: flex-start; padding: calc(var(--u) * 9) calc(var(--u) * 10) calc(var(--u) * 9); border-radius: calc(var(--u) * 12); text-align: left; }
+.slide-better .tile .w { font-size: calc(var(--u) * 13.5); font-weight: 800; font-stretch: 100%; letter-spacing: -.005em; line-height: 1.1; white-space: nowrap; }
+.slide-better .tile .v { margin-top: calc(var(--u) * 6); font-size: calc(var(--u) * 36); font-weight: 900; font-stretch: 125%; letter-spacing: -.035em; line-height: .9; }
+.slide-better .tile .k { margin-top: calc(var(--u) * 3); font-size: calc(var(--u) * 10.5); font-weight: 650; opacity: .72; }
+.slide-better .t0 { background: #ff9ad5; color: #1c0721; }
+.slide-better .t1 { background: #ffe6f4; color: #1c0721; }
+.slide-better .t2 { background: #d14fd8; color: #fff4fb; }
+.slide-better .t3 { background: #8fa6ff; color: #0c0a26; }
+.slide-better .t4 { background: #5a1a9e; color: #ffe6f4; }
+.slide-better .t5 { background: #2b1145; color: #f6c2ff; box-shadow: inset 0 0 0 1.5px #a35bd6; }
+/* the last beat has one focus: the wall steps back */
+.slide-better.beat-2:not(.measuring) .tiles { opacity: .4; }
+.slide-better .last { margin-top: calc(var(--u) * 58); }
+.slide-better .last .gap { display: inline-block; width: calc(var(--u) * 28); }

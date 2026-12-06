@@ -1,0 +1,14 @@
+/* 7 goal: a dark terminal card, then a rubber stamp in ember red */
+.slide-goal .setup { max-width: calc(var(--u) * 340); }
+.slide-goal .term { position: relative; width: calc(var(--u) * 280); margin-top: calc(var(--u) * 20); border-radius: calc(var(--u) * 14); background: rgba(10, 8, 12, .92); box-shadow: 0 0 0 1px rgba(255, 255, 255, .1), 0 calc(var(--u) * 20) calc(var(--u) * 40) rgba(0, 0, 0, .5); text-align: left; overflow: hidden; }
+.slide-goal .tbar { display: flex; gap: calc(var(--u) * 6); padding: calc(var(--u) * 11) calc(var(--u) * 14); border-bottom: 1px solid rgba(255, 255, 255, .08); }
+.slide-goal .tbar i { width: calc(var(--u) * 9); height: calc(var(--u) * 9); border-radius: 50%; background: rgba(255, 255, 255, .22); }
+.slide-goal .cmd { position: relative; padding: calc(var(--u) * 16) calc(var(--u) * 18) calc(var(--u) * 20); font-size: calc(var(--u) * 40); font-weight: 800; font-stretch: 100%; letter-spacing: -.01em; line-height: 1; color: #fff1e8; white-space: nowrap; }
+.slide-goal .cmd .pr { color: #ff3b5c; margin-right: calc(var(--u) * 12); }
+.slide-goal .cmd .tw i { font-style: normal; }
+.slide-goal .cmd .caret { background: #ff9a5a; }
+.slide-goal .stamp { margin-top: calc(var(--u) * 40); }
+.slide-goal .sb { display: flex; flex-direction: column; align-items: center; padding: calc(var(--u) * 14) calc(var(--u) * 22) calc(var(--u) * 12); border: calc(var(--u) * 5) solid #ff5a72; border-radius: calc(var(--u) * 12); color: #ff5a72; transform: rotate(-7deg); box-shadow: inset 0 0 0 calc(var(--u) * 2.5) rgba(18, 6, 10, .55); background: rgba(18, 6, 10, .35); }
+.slide-goal .sb .n { font-size: calc(var(--u) * 132); color: #ff5a72; }
+.slide-goal .sl { margin-top: calc(var(--u) * 8); font-size: calc(var(--u) * 17); font-weight: 900; font-stretch: 125%; letter-spacing: .14em; text-transform: uppercase; }
+.slide-goal .meaning { max-width: calc(var(--u) * 300); margin-top: calc(var(--u) * 34); }

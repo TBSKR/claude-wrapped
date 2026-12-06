@@ -1,0 +1,53 @@
+/* 15 models: the foil is CSS (a hue run and a moving glare); --hx, --hy and --g move the light. --cs scales the card on a short stage. */
+.slide-models { --foil: repeating-linear-gradient(118deg, #b9a8ff 0%, #8fd8ff 8%, #cbffc0 16%, #ffe7a3 24%, #f6c8ff 32%, #b9a8ff 40%); --glare: linear-gradient(112deg, transparent calc(var(--g, 45%) - 22%), rgba(255, 255, 255, .62) var(--g, 45%), transparent calc(var(--g, 45%) + 22%)); --disc: conic-gradient(from 200deg, #b9a8ff, #8fd8ff, #cbffc0, #ffe7a3, #f6c8ff, #b9a8ff); }
+.slide-models .stk { display: flex; flex-direction: column; align-items: center; }
+.slide-models .setup { color: #f4f1ff; }
+.slide-models .per { margin-top: calc(var(--u) * 8); max-width: calc(var(--u) * 350); }
+.slide-models .table { --k: calc(var(--u) * var(--cs, 1)); position: relative; width: calc(var(--k) * 214); height: calc(var(--k) * 296); margin-top: calc(var(--u) * 18); perspective: calc(var(--k) * 900); }
+
+/* the card: a foil edge around a dark face; it flips on its own axis */
+.slide-models .card { position: absolute; inset: 0; opacity: 0; transform-style: preserve-3d; will-change: transform; z-index: 2; }
+.slide-models .flip { position: absolute; inset: 0; transform-style: preserve-3d; }
+.slide-models .face { position: absolute; inset: 0; border-radius: calc(var(--k) * 16); backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; box-shadow: 0 calc(var(--k) * 18) calc(var(--k) * 44) rgba(0, 0, 0, .6), 0 0 calc(var(--k) * 40) color-mix(in srgb, var(--acc) 22%, transparent); }
+.slide-models .front { background: var(--glare), var(--foil); background-size: 100% 100%, 280% 280%; background-position: 0 0, var(--hx, 30%) var(--hy, 30%); }
+.slide-models .front::before { content: ''; position: absolute; inset: calc(var(--k) * 4); border-radius: calc(var(--k) * 12); background: radial-gradient(120% 70% at 30% 0%, #2c2068 0%, #150f2e 55%, #0d0a1e 100%); }
+.slide-models .front > * { position: absolute; }
+.slide-models .band { top: calc(var(--k) * 4); bottom: calc(var(--k) * 4); right: calc(var(--k) * 4); width: calc(var(--k) * 19); border-radius: 0 calc(var(--k) * 12) calc(var(--k) * 12) 0; background: var(--glare), var(--foil); background-size: 100% 100%, 280% 280%; background-position: 0 0, var(--hy, 30%) var(--hx, 30%); display: grid; place-items: center; }
+.slide-models .band span { writing-mode: vertical-rl; font-size: calc(var(--k) * 9); font-weight: 900; font-stretch: 125%; letter-spacing: .08em; text-transform: uppercase; color: #120d26; white-space: nowrap; }
+.slide-models .mono { left: calc(var(--k) * 43); top: calc(var(--k) * 24); width: calc(var(--k) * 106); height: calc(var(--k) * 106); border-radius: 50%; display: grid; place-items: center; background: var(--glare), var(--disc); font-size: calc(var(--k) * 64); font-weight: 900; font-stretch: 125%; line-height: 1; color: #120d26; box-shadow: 0 0 0 calc(var(--k) * 3) rgba(255, 255, 255, .2), 0 0 calc(var(--k) * 30) color-mix(in srgb, var(--acc) 45%, transparent); }
+.slide-models .mn { left: calc(var(--k) * 16); right: calc(var(--k) * 26); top: calc(var(--k) * 148); text-align: left; color: #f4f1ff; white-space: nowrap; }
+.slide-models .mname { display: block; line-height: .9; }
+.slide-models .fam { font-weight: 900; font-stretch: 125%; letter-spacing: -.035em; text-transform: uppercase; }
+.slide-models .ver { font-style: normal; font-weight: 900; font-stretch: 125%; letter-spacing: -.04em; color: var(--acc); }
+.slide-models .ms { left: calc(var(--k) * 16); right: calc(var(--k) * 26); bottom: calc(var(--k) * 18); display: grid; grid-template-columns: auto 1fr; gap: calc(var(--k) * 16); padding-top: calc(var(--k) * 12); border-top: 1px solid color-mix(in srgb, var(--acc) 30%, transparent); text-align: left; }
+.slide-models .st { display: flex; flex-direction: column; gap: calc(var(--k) * 5); }
+.slide-models .sv { font-size: calc(var(--k) * 25); font-weight: 900; font-stretch: 112%; letter-spacing: -.03em; line-height: .9; color: #f4f1ff; white-space: nowrap; }
+.slide-models .sl { font-size: calc(var(--k) * 8.5); font-weight: 800; font-stretch: 112%; letter-spacing: .08em; line-height: 1.2; text-transform: uppercase; color: var(--acc-soft); }
+.slide-models .back { transform: rotateY(180deg); background: var(--glare), var(--foil); background-size: 100% 100%, 280% 280%; background-position: 0 0, var(--hx, 30%) var(--hy, 30%); display: grid; place-items: center; }
+.slide-models .back .lat { position: absolute; inset: calc(var(--k) * 8); border-radius: calc(var(--k) * 10); background: repeating-linear-gradient(45deg, rgba(18, 13, 38, .55) 0 1px, transparent 1px calc(var(--k) * 10)), repeating-linear-gradient(-45deg, rgba(18, 13, 38, .55) 0 1px, transparent 1px calc(var(--k) * 10)); box-shadow: inset 0 0 0 calc(var(--k) * 1.5) rgba(18, 13, 38, .6); }
+.slide-models .back .emb { position: relative; width: calc(var(--k) * 96); height: calc(var(--k) * 96); border-radius: 50%; display: grid; place-items: center; background: #120d26; color: #f4f1ff; font-size: calc(var(--k) * 24); font-weight: 900; font-stretch: 125%; letter-spacing: -.03em; box-shadow: 0 0 0 calc(var(--k) * 3) rgba(255, 255, 255, .55); }
+
+/* the pack: a foil pouch with crimped ends, the size of the card; the strip on top tears off */
+.slide-models .pack { position: absolute; left: -2%; top: -1%; width: 104%; height: 102%; z-index: 15; cursor: pointer; opacity: 0; filter: drop-shadow(0 calc(var(--k) * 26) calc(var(--k) * 30) rgba(0, 0, 0, .6)); }
+.slide-models .pbody, .slide-models .ptop { position: absolute; left: 0; right: 0; background: var(--glare), var(--foil); background-size: 100% 100%, 260% 260%; background-position: 0 0, var(--hx, 30%) var(--hy, 30%); }
+.slide-models .pbody { top: calc(var(--k) * 38); bottom: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: calc(var(--k) * 18); }
+.slide-models .ptop { top: 0; height: calc(var(--k) * 44); display: flex; align-items: flex-end; justify-content: flex-end; padding: 0 calc(var(--k) * 14) calc(var(--k) * 9); border-bottom: calc(var(--k) * 1.5) dashed rgba(18, 13, 38, .55); transform-origin: 80% 100%; }
+.slide-models .ptop span { font-size: calc(var(--k) * 8.5); font-weight: 900; font-stretch: 125%; letter-spacing: .1em; text-transform: uppercase; color: rgba(18, 13, 38, .72); }
+.slide-models .pk-t { display: flex; flex-direction: column; align-items: center; transform: skewX(-9deg); color: #120d26; font-weight: 900; font-stretch: 125%; text-transform: uppercase; letter-spacing: -.04em; line-height: .84; font-size: calc(var(--k) * 42); -webkit-text-stroke: calc(var(--k) * 2.5) rgba(255, 255, 255, .85); paint-order: stroke fill; }
+.slide-models .pk-s { margin-top: calc(var(--k) * 14); font-size: calc(var(--k) * 11); font-weight: 800; font-stretch: 112%; letter-spacing: .02em; color: rgba(18, 13, 38, .8); }
+.slide-models .pk-f { position: absolute; left: 0; right: 0; bottom: calc(var(--k) * 26); font-size: calc(var(--k) * 11); font-weight: 700; color: rgba(18, 13, 38, .62); }
+
+/* the rest of the lineup: a ranked list under the card */
+.slide-models .after { position: relative; display: flex; flex-direction: column; align-items: center; margin-top: calc(var(--u) * 18); }
+.slide-models .hint { position: absolute; left: 0; right: 0; top: calc(var(--u) * 2); color: var(--acc); }
+.slide-models .rest { width: calc(var(--u) * 304); display: grid; gap: calc(var(--u) * 8); list-style: none; margin: 0; padding: 0; }
+.slide-models .row { display: grid; grid-template-columns: calc(var(--u) * 26) calc(var(--u) * 100) 1fr calc(var(--u) * 78); align-items: center; gap: calc(var(--u) * 10); height: calc(var(--u) * 28); text-align: left; }
+.slide-models .chip { width: calc(var(--u) * 26); height: calc(var(--u) * 26); border-radius: 50%; display: grid; place-items: center; background: var(--disc); font-size: calc(var(--u) * 13); font-weight: 900; font-stretch: 125%; color: #120d26; }
+.slide-models .rn { font-size: calc(var(--u) * 16.5); font-weight: 800; font-stretch: 112%; letter-spacing: -.01em; color: #f4f1ff; white-space: nowrap; }
+.slide-models .rb { height: calc(var(--u) * 8); border-radius: 99px; background: color-mix(in srgb, var(--acc) 16%, transparent); overflow: hidden; }
+.slide-models .rb i { display: block; height: 100%; width: calc(max(var(--w), .03) * 100%); border-radius: 99px; background: color-mix(in srgb, var(--acc) 80%, #fff); transform-origin: left center; scale: 0 1; }
+.slide-models .rv { font-size: calc(var(--u) * 16.5); font-weight: 900; font-stretch: 112%; color: var(--acc); text-align: right; white-space: nowrap; }
+.slide-models .rv small { font-size: calc(var(--u) * 11); font-weight: 700; color: var(--acc-soft); }
+.slide-models .then { margin-top: calc(var(--u) * 14); max-width: calc(var(--u) * 300); }
+.slide-models.measuring .card, .slide-models.measuring .flip { transform: none !important; }
+.slide-models.measuring .stk { translate: none !important; }

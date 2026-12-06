@@ -1,0 +1,14 @@
+/* Clock (options/06-clock): Unbounded (wide, soft, heavy) for the big type, Figtree for small text, light by the hour */
+html[data-look="clock"] { --display: 'Unbounded'; --body: 'Figtree'; --pen: #ff5e57; --fg: #f3f4ff; --hi: #ffffff; --hot: #ffc46b; --on-hot: #1c1206; --alt: #c8d0ff; --ground: #040509; --surround: #030408; }
+html[data-look="clock"][data-theme] { --acc: #d8d0ff; --acc-soft: #a6a2c8; }
+html[data-look="clock"][data-theme="growth"], html[data-look="clock"][data-theme="citrus"], html[data-look="clock"][data-theme="coral"], html[data-look="clock"][data-theme="ember"], html[data-look="clock"][data-theme="berry"] { --acc: #ffd9a0; --acc-soft: #c9ab88; }
+html[data-look="clock"][data-theme="mint"], html[data-look="clock"][data-theme="pool"], html[data-look="clock"][data-theme="fleet"] { --acc: #bfe3ff; --acc-soft: #93b2c8; }
+/* Unbounded is wide by itself: no faux width, a little less weight on the long lines */
+html[data-look="clock"] .slide :is(.t-l, .t-m, .t-quote) { letter-spacing: -.035em; }
+html[data-look="clock"] .slide .t-s { font-weight: 550; }
+/* setup lines and labels in Figtree, as the subs of the option; Unbounded keeps the numbers, the titles and the quotes */
+html[data-look="clock"] .slide .t-m { font-family: var(--body), system-ui, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+html[data-look="clock"] .slide .t-quote { line-height: 1.02; }
+html[data-look="clock"] .slide-better .tile .w { font-size: calc(var(--u) * 10.5); font-family: var(--body), system-ui, sans-serif; }
+html[data-look="clock"] .slide-models .sv { font-size: calc(var(--k) * 19); }
+html[data-look="clock"] .slide-models .rn { font-size: calc(var(--u) * 14); }

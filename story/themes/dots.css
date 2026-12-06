@@ -1,0 +1,3 @@
+/* Dots (options/03-dots): Mona Sans, white type, gray small text, one ultramarine accent (the pen too) */
+html[data-look="dots"] { --pen: #4f63ff; --fg: #f4f5fa; --hi: #ffffff; --hot: #4c62ff; --on-hot: #ffffff; --alt: #a0b0ff; --ground: #0b0c10; --surround: #060709; }
+html[data-look="dots"][data-theme] { --acc: #e6e9f7; --acc-soft: #9196a8; }

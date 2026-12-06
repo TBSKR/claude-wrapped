@@ -1,0 +1,5 @@
+/* Swiss (options/07-swiss): Roboto Flex, white type, black on the signal colors, a signal red pen */
+html[data-look="swiss"] { --display: 'Roboto Flex'; --body: 'Roboto Flex'; --pen: #ff2d1a; --fg: #ffffff; --hi: #ffffff; --hot: #ffd21a; --on-hot: #0b0b0c; --alt: #5576ff; --ground: #0b0b0c; --surround: #050505; }
+html[data-look="swiss"][data-theme] { --acc: #ffffff; --acc-soft: #b4b4b8; }
+/* the type tells the joke: the modest half of his line in a hairline, the claim in black */
+html[data-look="swiss"] .slide-dayone .big .ln-0, html[data-look="swiss"] .slide-dayone .big .ln-1 { font-weight: 250; }
